@@ -1,0 +1,9 @@
+ultralytics
+fastapi
+uvicorn
+opencv-python
+easyocr
+pytesseract
+python-multipart
+sqlalchemy
+requests
